@@ -7,7 +7,7 @@ function NewPlantForm({ onAddPlant }) {
 
   function handleSubmit(e) {
     e.preventDefault();
-    onAddPlant({ name, image, price: parseFloat(price), soldOut: false });
+    onAddPlant({ name, image, price });
     setName("");
     setImage("");
     setPrice("");
